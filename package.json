@@ -1,0 +1,15 @@
+{
+  "name": "anime-academy-relay",
+  "version": "1.0.0",
+  "description": "Internet relay (room-code matchmaking) for Anime Academy online multiplayer",
+  "main": "relay.js",
+  "scripts": {
+    "start": "node relay.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
